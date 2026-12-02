@@ -10,7 +10,7 @@ O site apresenta quem eu sou, as ferramentas que utilizo, o que gosto de fazer, 
 | --- | --- |
 | `index.html` | Apresentação, formação, ferramentas, atividades favoritas e contato |
 | `projetos.html` | Projetos desenvolvidos na faculdade, como o **Último Byte** (Projeto 1) |
-| `sobre.html` | Quem eu sou, interesses profissionais e o que me inspira |
+| `sobre.html` | Quem eu sou e meus interesses profissionais |
 
 ## Tecnologias
 
