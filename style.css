@@ -97,6 +97,8 @@ button.btn { font-family: inherit; cursor: pointer; background: transparent; col
 .btn.whatsapp { background: #25d366; border-color: #25d366; color: #ffffff; }
 .btn.linkedin { display: inline-flex; align-items: center; gap: 10px; background: #ffffff; border-color: #0a66c2; color: #0a66c2; }
 .btn.linkedin img { width: 28px; height: 28px; display: block; }
+.btn.github { display: inline-flex; align-items: center; gap: 10px; background: #ffffff; border-color: #24292f; color: #24292f; }
+.btn.github img { width: 28px; height: 28px; display: block; }
 .links .btn { padding: 9px 18px; }
 .links .btn.sq { border-radius: 12px; background: transparent; color: var(--text); border-color: var(--navy2); }
 .links .btn.sq[aria-current="page"] { background: var(--navy2); color: #fff; }
