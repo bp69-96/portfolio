@@ -22,7 +22,6 @@ O site apresenta quem eu sou, as ferramentas que utilizo, o que gosto de fazer, 
 
 - **Período automático:** o período atual do curso é calculado pela data e muda sozinho a cada semestre.
 - **Formulário de contato por e-mail:** valida os campos e envia a mensagem sem sair da página.
-- **Contato pelo WhatsApp:** monta uma mensagem pronta com o nome do visitante e abre a conversa.
 - **Transição entre páginas:** o conteúdo sai e entra com uma animação suave (desativada para quem prefere menos movimento).
 
 ## Estrutura

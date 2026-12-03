@@ -3,10 +3,9 @@
 /* ==========================================================
    Portfólio de Bruno Parente — comportamento da página
    1) Período atual do curso (muda sozinho a cada semestre)
-   2) Janelas de contato (e-mail e WhatsApp)
+   2) Janela de contato (e-mail)
    3) Envio do formulário de e-mail
    4) Movimento suave ao trocar de página
-   5) Abertura do WhatsApp com mensagem pronta
    ========================================================== */
 
 /* 1) Período atual: do 1º ao 8º, trocando em janeiro e em julho.
@@ -26,7 +25,7 @@
   el.textContent = periodo + "º Período";
 })();
 
-/* 2) Abrir e fechar as janelas de contato */
+/* 2) Abrir e fechar a janela de contato */
 (function () {
   var aberta = null;
 
@@ -150,59 +149,4 @@
     document.body.classList.add("saindo");
     setTimeout(function () { window.location.href = destino.href; }, 260);
   });
-})();
-
-/* 5) WhatsApp: pede o nome e abre a conversa com a mensagem pronta */
-(function () {
-  /* Código do país + DDD + número, só dígitos */
-  var NUMERO = "5581996460492";
-
-  var form = document.getElementById("form-whatsapp");
-  if (!form) return;
-  var campo = document.getElementById("wa-nome");
-  var previa = document.getElementById("wa-previa");
-  var status = document.getElementById("status-wa");
-
-  function texto() {
-    var nome = campo.value.trim() || "(seu nome)";
-    return "Olá, Bruno Parente! Me chamo " + nome + ", gostaria de entrar em contato com você.";
-  }
-
-  function atualizar() { previa.textContent = texto(); }
-
-  document.querySelectorAll("[data-abrir='pagina-whatsapp']").forEach(function (botao) {
-    botao.addEventListener("click", function () {
-      status.className = "status";
-      status.textContent = "";
-      atualizar();
-    });
-  });
-
-  campo.addEventListener("input", atualizar);
-
-  form.addEventListener("submit", function (evento) {
-    evento.preventDefault();
-
-    if (!campo.value.trim()) {
-      status.className = "status erro";
-      status.textContent = "Digite seu nome para continuar.";
-      campo.focus();
-      return;
-    }
-
-    var url = "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(texto());
-    window.open(url, "_blank", "noopener");
-
-    status.className = "status ok";
-    status.textContent = "Abrindo o WhatsApp... Se não abrir, ";
-    var link = document.createElement("a");
-    link.href = url;
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.textContent = "clique aqui";
-    status.appendChild(link);
-    status.appendChild(document.createTextNode("."));
-  });
-
-  atualizar();
 })();
