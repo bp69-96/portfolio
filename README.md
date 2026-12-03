@@ -56,4 +56,4 @@ Não é preciso instalar nada.
 **Bruno Parente** — estudante de Ciência da Computação na CESAR School
 
 - GitHub: [@bp69-96](https://github.com/bp69-96)
-- LinkedIn: [Bruno Parente](https://www.linkedin.com/in/bruno-parente-222485428)
+- LinkedIn: [Bruno Parente](https://www.linkedin.com/in/brunoparente-tech)
